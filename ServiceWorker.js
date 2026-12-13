@@ -1,15 +1,15 @@
 // Offline and update handling for the Web build (ADR-0003, STORY-009). Unity fills in the template macros at build time.
 // The cache name carries the build time, so every build (code, data or template change) gets its own cache.
 const cachePrefix = "space-sim-";
-const cacheName = cachePrefix + "1.0-2026-10-26T16:55:00.137Z";
+const cacheName = cachePrefix + "1.0-2026-12-13T19:01:33.746Z";
 const pageUrl = "index.html";
 const precacheUrls = [
     pageUrl,
     "manifest.webmanifest",
-    "Build/ed9122d3d757aefa272d2c4cc8888962.loader.js",
-    "Build/57a7dd781cf8cd25f837ec6dbb5ec82f.framework.js",
-    "Build/5e4dbb18c2b04309eadcc1722ed0d0b4.data",
-    "Build/ced06002f5fcda13753ea2600fb342da.wasm",
+    "Build/f7164197c9915d08873ad462bbf6d313.loader.js",
+    "Build/24309e8bfbd8f9d9a23262906f2ca865.framework.js",
+    "Build/2dea269d0ab2f8eb501948c56f484661.data",
+    "Build/a54a065cd920e601a909c1fd3b526327.wasm",
     "TemplateData/style.css",
     "TemplateData/favicon.ico",
     "TemplateData/icons/icon-192.png",
@@ -19,6 +19,11 @@ const precacheUrls = [
     "TemplateData/progress-bar-full-dark.png",
     // BuildScript replaces the next line with the StreamingAssets files (Addressables).
     "StreamingAssets/aa/AddressablesLink/link.xml",
+    "StreamingAssets/aa/WebGL/e3db4b4409883a0d8a246d9c0888c2ea_monoscripts_144f4d1b43fef67ba31af828d4e78a1c.bundle",
+    "StreamingAssets/aa/WebGL/localization-assets-shared_assets_all.bundle",
+    "StreamingAssets/aa/WebGL/localization-locales_assets_all.bundle",
+    "StreamingAssets/aa/WebGL/localization-string-tables-english_assets_all.bundle",
+    "StreamingAssets/aa/WebGL/localization-string-tables-polish_assets_all.bundle",
     "StreamingAssets/aa/catalog.bin",
     "StreamingAssets/aa/catalog.hash",
     "StreamingAssets/aa/settings.json",

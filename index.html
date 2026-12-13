@@ -24,7 +24,10 @@
     <script>
       window.addEventListener("load", function () {
         if ("serviceWorker" in navigator) {
-          navigator.serviceWorker.register("ServiceWorker.js");
+          // Without a worker the game still runs, just not offline; uncaught, Unity's loader takes it for a load error.
+          navigator.serviceWorker.register("ServiceWorker.js").catch(function (error) {
+            console.warn("Service worker not registered, no offline play: " + error);
+          });
         }
       });
 
@@ -59,14 +62,14 @@
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/ed9122d3d757aefa272d2c4cc8888962.loader.js";
+      var loaderUrl = buildUrl + "/f7164197c9915d08873ad462bbf6d313.loader.js";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/5e4dbb18c2b04309eadcc1722ed0d0b4.data",
-        frameworkUrl: buildUrl + "/57a7dd781cf8cd25f837ec6dbb5ec82f.framework.js",
-        codeUrl: buildUrl + "/ced06002f5fcda13753ea2600fb342da.wasm",
+        dataUrl: buildUrl + "/2dea269d0ab2f8eb501948c56f484661.data",
+        frameworkUrl: buildUrl + "/24309e8bfbd8f9d9a23262906f2ca865.framework.js",
+        codeUrl: buildUrl + "/a54a065cd920e601a909c1fd3b526327.wasm",
         streamingAssetsUrl: "StreamingAssets",
-        companyName: "DefaultCompany",
+        companyName: "RemboL Entertainments",
         productName: "Space Sim",
         productVersion: "1.0",
         showBanner: unityShowBanner,
